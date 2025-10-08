@@ -1,0 +1,6 @@
+{
+  "name": "L&D HUB",
+  "description": "Aplikasi untuk memonitor Learning Journey semua peserta pelatihan di L&D INDONESIA.",
+  "icon": "icon.png",
+  "requestFramePermissions": []
+}
